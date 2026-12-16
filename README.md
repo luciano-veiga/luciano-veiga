@@ -103,6 +103,7 @@ Aqui você encontrará laboratórios, estudos, projetos, automações e experime
 - [Google Cybersecurity Professional Certificate (v.2)](https://www.credly.com/badges/9a0ea508-c87b-49cc-8876-f906bab91716/public_url)
 - [Google AI Essentials](https://www.credly.com/badges/332bf185-6ce1-441f-be0b-aff044d89520/public_url)
 - [Google Prompting Essentials](https://www.credly.com/badges/9b498d1a-4bfc-4682-9741-e604fe2ee83c/public_url)
+- Cisco Networking Academy — Digital Safety and Security Awareness (dez/2026), Digital Awareness (dez/2026), Cisco Networking Academy Learn-A-Thon 2026 (dez/2026) — badges verificáveis em https://www.credly.com/users/luciano-veiga.0baad1ca/badges/credly
 
 ---
 
