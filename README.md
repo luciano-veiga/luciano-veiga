@@ -122,7 +122,7 @@ Aqui você encontrará laboratórios, estudos, projetos, automações e experime
 
 ## 💻 Linguagens Mais Utilizadas
 
-![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=luciano-veiga&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=luciano-veiga&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 
 
