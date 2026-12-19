@@ -116,7 +116,7 @@ Aqui você encontrará laboratórios, estudos, projetos, automações e experime
 [![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luciano-veiga&theme=github_dark)](https://github.com/luciano-veiga)
 [![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=luciano-veiga&theme=github_dark)](https://github.com/luciano-veiga)
 
-[![Streak](https://streak-stats.demolab.com?user=luciano-veiga&theme=github-dark&hide_border=true)](https://github.com/luciano-veiga)
+[![Streak](https://streak-stats.demolab.com?user=luciano-veiga&theme=github-dark&hide_border=true&v=20261219)](https://github.com/luciano-veiga)
 
 
 
