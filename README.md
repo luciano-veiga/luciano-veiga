@@ -11,14 +11,14 @@ Profissional de Tecnologia da Informação com experiência em Infraestrutura, R
 
 Acredito que tecnologia deve resolver problemas reais. Por isso, gosto de entender a causa dos desafios, automatizar processos repetitivos e construir soluções escaláveis, da administração de ambientes Linux e redes até arquiteturas em nuvem.
 
-Redes, servidores e infra que não podem cair.
+Redes inteligentes. Pessoas conectadas.
 
 ### 🌐 ISP & Redes
 
 - 📡 Noc N2
 - 🎧 Experiência em Gerenciamento de Equipes tecnica e administrativa
 - 📶 Experiência prática com MikroTik (RouterOS, BGP, roteamento, QoS)
-- 🏗️ Montagem e manutenção física de hacks de datacenter (cabeamento, energia, climatização, organização de sala)
+- 🏗️ Montagem e manutenção física de racks de datacenter (cabeamento, energia, climatização, organização de sala)
 
 ### 🏠 Homelab & Infraestrutura
 
