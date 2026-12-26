@@ -7,14 +7,15 @@
 
 ## Sobre Mim 👨‍💻
 
-Profissional de Tecnologia da Informação com experiência em Infraestrutura, Redes, Suporte e Gestão de TI, expandindo continuamente minha atuação em Cloud Computing (AWS), automação e desenvolvimento.
+Trabalho com redes e infraestrutura em provedor de internet: BGP, OSPF, MikroTik, GPON e monitoramento com Zabbix e Grafana. Sou AWS Certified Solutions Architect e estudo para o CCNA.
 
-Acredito que tecnologia deve resolver problemas reais. Por isso, gosto de entender a causa dos desafios, automatizar processos repetitivos e construir soluções escaláveis, da administração de ambientes Linux e redes até arquiteturas em nuvem.
+Aqui eu mostro prática, não só certificado: laboratório de observabilidade validado, scripts RouterOS testados toda quarta e ferramentas que nasceram de problema real de operação. Se está neste perfil, foi testado antes de ser publicado.
 
-Redes inteligentes. Pessoas conectadas.
+🇧🇷 Português nativo · 🇺🇸 English: basic, improving
+
+🌐 Portfólio: [lucianoveiga.is-a.dev](https://lucianoveiga.is-a.dev) · Redes inteligentes. Pessoas conectadas.
 
 ### 🌐 ISP & Redes
-
 - 📡 Noc N2
 - 🎧 Experiência em Gerenciamento de Equipes tecnica e administrativa
 - 📶 Experiência prática com MikroTik (RouterOS, BGP, roteamento, QoS)
