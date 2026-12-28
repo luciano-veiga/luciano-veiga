@@ -46,7 +46,6 @@ Aqui eu mostro prática, não só certificado: laboratório de observabilidade v
 - 🌐 **Redes:** MikroTik/RouterOS, BGP, montagem de datacenter
 - ☁️ **Cloud:** AWS
 - 🐳 **Infra:** Docker, IaC (em evolução)
-- 💻 **Dev:** C#, ASP.NET Core, VueJS
 - 🐧 **SO:** Linux
 
 ## 🎓 Formação
