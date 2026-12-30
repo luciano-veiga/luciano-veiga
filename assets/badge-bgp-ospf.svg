@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="58" viewBox="0 0 240 58" role="img" aria-label="BGP / OSPF">
+<rect x="1" y="1" width="238" height="56" rx="12" fill="#0D1E33" stroke="#38BDF8" stroke-opacity=".55"/>
+<circle cx="31" cy="29" r="17" fill="#07111F" stroke="#38BDF8"/>
+<text x="31" y="35" text-anchor="middle" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#38BDF8">⇄</text>
+<text x="58" y="36" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="650" fill="#F8FAFC">BGP / OSPF</text></svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="84" viewBox="0 0 560 84" role="img" aria-label="Abrir portfólio lucianoveiga.is-a.dev">
+<rect x="2" y="2" width="556" height="80" rx="16" fill="#0D1E33" stroke="#38BDF8" stroke-width="2"/>
+<circle cx="48" cy="42" r="10" fill="#38BDF8"><animate attributeName="opacity" values="1;.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="78" y="38" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#F8FAFC">Meu portfólio interativo</text>
+<text x="78" y="64" font-family="Consolas,monospace" font-size="18" fill="#38BDF8">lucianoveiga.is-a.dev →</text></svg>

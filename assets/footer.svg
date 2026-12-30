@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Redes inteligentes. Pessoas conectadas.">
+<rect width="1200" height="110" rx="18" fill="#07111F"/>
+<path d="M40 55 H420" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="44;0" dur="1.4s" repeatCount="indefinite"/></path>
+<path d="M780 55 H1160" stroke="#34D399" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="44;0" dur="1.4s" repeatCount="indefinite"/></path>
+<circle cx="600" cy="55" r="9" fill="#38BDF8"><animate attributeName="r" values="7;12;7" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="600" y="38" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#F8FAFC">Redes inteligentes. Pessoas conectadas.</text>
+<text x="600" y="88" text-anchor="middle" font-family="Consolas,monospace" font-size="15" fill="#94B8D8">lucianoveiga.is-a.dev</text></svg>
