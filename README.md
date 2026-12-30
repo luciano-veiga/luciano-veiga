@@ -1,12 +1,8 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="Luciano Veiga — Redes, Cloud e Segurança" width="100%" />
-</p>
+<p align="center"><img src="assets/hero.svg" alt="Luciano Veiga — Redes, Cloud e Segurança" width="100%" /></p>
 
-<p align="center">
-  <a href="https://lucianoveiga.is-a.dev"><img src="assets/cta-portfolio.svg" alt="Conhecer meu portfólio" /></a>
-</p>
+<p align="center"><a href="https://lucianoveiga.is-a.dev"><img src="assets/cta-portfolio.svg" alt="Conhecer meu portfólio" /></a></p>
 
-## 01 · Sobre
+## Sobre Mim 👨‍💻
 
 Trabalho com redes e infraestrutura em provedor de internet: BGP, OSPF, MikroTik, GPON e monitoramento com Zabbix e Grafana. Sou AWS Certified Solutions Architect e estudo para o CCNA.
 
@@ -16,59 +12,118 @@ Aqui eu mostro prática, não só certificado: laboratório de observabilidade v
 
 🌐 Portfólio: [lucianoveiga.is-a.dev](https://lucianoveiga.is-a.dev) · Redes inteligentes. Pessoas conectadas.
 
-## 02 · Stack
-
-<p align="center">
-  <img src="assets/badge-mikrotik.svg" alt="MikroTik RouterOS" />
-  <img src="assets/badge-bgp-ospf.svg" alt="BGP / OSPF" />
-  <img src="assets/badge-eve-ng.svg" alt="EVE-NG" />
-  <img src="assets/badge-wireshark.svg" alt="Wireshark" />
-  <img src="assets/badge-zabbix.svg" alt="Zabbix" />
-  <img src="assets/badge-grafana.svg" alt="Grafana" />
-  <img src="assets/badge-linux.svg" alt="Linux" />
-  <img src="assets/badge-docker.svg" alt="Docker" />
-  <img src="assets/badge-aws.svg" alt="AWS" />
-  <img src="assets/badge-python.svg" alt="Python" />
-</p>
-
-**Ferramentas e tecnologias:** MikroTik/RouterOS, BGP, OSPF, GPON, Zabbix, Grafana, Prometheus, Linux, Docker, AWS, Python, Git, GitHub Actions, Terraform, Ansible, EVE-NG e Wireshark.
-
-- 📡 NOC N2 e experiência em gerenciamento de equipes técnica e administrativa
+### 🌐 ISP & Redes
+- 📡 Noc N2
+- 🎧 Experiência em Gerenciamento de Equipes tecnica e administrativa
 - 📶 Experiência prática com MikroTik (RouterOS, BGP, roteamento, QoS)
 - 🏗️ Montagem e manutenção física de racks de datacenter (cabeamento, energia, climatização, organização de sala)
-- 🏠 Homelab estruturado para testar e validar antes de levar para produção
-- 🔄 Automatizando o que antes era manual, do provisionamento à configuração
 
-## 03 · Projetos em destaque
+### 🏠 Homelab & Infraestrutura
 
-| Projeto | O que é |
-| --- | --- |
-| [homelab-monitoring](https://github.com/luciano-veiga/homelab-monitoring) | Laboratório de observabilidade |
-| [RouterForge NOC](https://github.com/luciano-veiga/mikrotik-failover-generator) | Gerador de failover MikroTik |
-| [devops-home-lab](https://github.com/luciano-veiga/devops-home-lab) | Homelab DevOps |
-| [devsecops-task-manager](https://github.com/luciano-veiga/devsecops-task-manager) | Aplicação DevSecOps |
-| [quarta-do-mikrotik](https://github.com/luciano-veiga/quarta-do-mikrotik) | Scripts RouterOS testados toda quarta |
-| [aws-terraform-localstack-lab](https://github.com/luciano-veiga/aws-terraform-localstack-lab) | Laboratório AWS com Terraform e LocalStack |
-| [plantao-noc](https://github.com/luciano-veiga/plantao-noc) | Ferramentas de plantão NOC |
+- 🔧 Mantenho um homelab estruturado para testar e validar antes de levar pra produção
+- 🐳 Orquestração de containers com Docker
+- ☁️ Expandindo conhecimento em AWS (migração de workloads on-prem/homelab para nuvem)
+- 🔄 Automatizando o que antes era manual de provisionamento a configuração
 
-## 04 · Certificações
+### 💻 Desenvolvimento
 
-- AWS Certified Solutions Architect
-- Estudos em andamento para o CCNA
-- Badges e credenciais verificáveis no [Credly](https://www.credly.com/users/luciano-veiga)
+- 🛠️ Construo ferramentas para resolver problema de infra, não só configuro na mão
+- 📊 Projeto atual: [homelab-monitoring](https://github.com/luciano-veiga/homelab-monitoring) laboratório de observabilidade estilo NOC/ISP via Docker Compose: Prometheus + Grafana + Node Exporter no host, MikroTik hEX S monitorado via SNMP (snmp_exporter) e Zabbix como segundo pilar com descoberta automática (LLD) de 75+ itens, com critérios de estabilidade (SLI/SLO) e runbooks reais de troubleshooting
+- 📦 Também mantenho o [RouterForge NOC](https://github.com/luciano-veiga/mikrotik-failover-generator), gerador web de scripts `.rsc` para MikroTik com failover automático entre até 3 links WAN, 100% client-side (HTML/CSS/JS puro, sem backend)
 
-## 05 · GitHub em números
+## 🚀 Objetivos Atuais
 
-<p align="center">
-  <img src="./profile/streak.svg" alt="GitHub streak de Luciano Veiga" />
-</p>
+- ☁️ Aprofundar AWS e arquiteturas híbridas (homelab + nuvem)
+- 🐋 Evoluir para Kubernetes, saindo do Docker puro
+- 📊 Implementar monitoramento de meu HomeLAB (Grafana + Prometheus) já uso essas ferramentas na operação do ISP
+- 📝 Documentar mais o que já sei na prática de config de MikroTik a decisões de arquitetura de datacenter
 
-## 06 · Contato
+## 🛠️ Tecnologias
 
-- 🌐 Portfólio: [lucianoveiga.is-a.dev](https://lucianoveiga.is-a.dev)
-- 💼 LinkedIn: [linkedin.com/in/lucianoveiga-ti](https://www.linkedin.com/in/lucianoveiga-ti/)
-- 🏅 Credly: [credly.com/users/luciano-veiga](https://www.credly.com/users/luciano-veiga)
+- 🌐 **Redes:** MikroTik/RouterOS, BGP, montagem de datacenter
+- ☁️ **Cloud:** AWS
+- 🐳 **Infra:** Docker, IaC (em evolução)
+- 🐧 **SO:** Linux
 
-<p align="center">
-  <img src="assets/footer.svg" alt="Luciano Veiga" width="100%" />
-</p>
+## 🎓 Formação
+
+- 🎓 Análise e Desenvolvimento de Sistemas (ADS) — UniCesumar
+
+
+## 📚 Estudo
+
+💡 Atualmente estudo e desenvolvo projetos práticos envolvendo:
+
+Cloud Computing (AWS)
+Linux e Automação
+Redes e Infraestrutura
+Containers e Virtualização
+DevOps e Observabilidade
+Python e Automação com IA
+Agentes de IA e Automação de Fluxos (n8n)
+
+🎯 Meu objetivo é evoluir para desafios em Cloud, DevOps e SRE, unindo a experiência adquirida em infraestrutura tradicional às práticas modernas de engenharia de plataformas.
+
+Aqui você encontrará laboratórios, estudos, projetos, automações e experimentos que fazem parte da minha evolução contínua.
+
+📍 Sempre aberto a aprender, compartilhar conhecimento e construir conexões com profissionais de tecnologia.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucianoveiga-ti/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:veiga.luciano@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5577981509804)
+
+---
+
+## 🚀 Projetos em Destaque
+
+| Projeto | Problema | Solução | Stack Principal |
+| --- | --- | --- | --- |
+| 📊 **[homelab-monitoring](https://github.com/luciano-veiga/homelab-monitoring)** | Monitoramento caseiro isolado, sem visão de rede e sem redundância entre ferramentas | Laboratório estilo NOC/ISP via Docker Compose: Prometheus + Grafana + Node Exporter no host, MikroTik hEX S monitorado por SNMP (snmp_exporter), e Zabbix como segundo pilar com descoberta automática de 75+ itens, tudo com critérios de estabilidade (SLI/SLO) e runbooks reais de troubleshooting | Docker Compose, Prometheus, Grafana, Node Exporter, snmp_exporter, MikroTik/SNMP, Zabbix, PostgreSQL |
+| 🔧 **[devops-home-lab](https://github.com/luciano-veiga/devops-home-lab)** | Lab DevOps completo exige múltiplos `docker run` manuais | Stack única via `docker compose up -d` com GitLab, Zabbix, Grafana, MiniStack (AWS local) | Docker Compose, GitLab, Zabbix, Grafana, Prometheus, MinIO, MiniStack |
+| 🛡️ [devsecops-task-manager](https://github.com/luciano-veiga/devsecops-task-manager) | Pipelines CI/CD sem segurança nativa | Pipeline GitLab CI com SAST (Bandit), SCA (pip-audit), secrets (Gitleaks), DAST (OWASP ZAP) e gate SonarQube sobre app Flask | GitLab CI, Python/Flask, Bandit, Gitleaks, ZAP, SonarQube, Docker |
+| 📡 [quarta-do-mikrotik](https://github.com/luciano-veiga/quarta-do-mikrotik) | Scripts MikroTik soltos, sem teste nem rollback, viram risco em produção | Série semanal: toda quarta um script RouterOS novo, testado em laboratório, documentado, com verificação e rollback | MikroTik, RouterOS, BGP, QoS, Automação de Redes |
+| ☁️ **[aws-terraform-localstack-lab](https://github.com/luciano-veiga/aws-terraform-localstack-lab)** | Testar IaC na AWS real gera custo/risco | Módulos Terraform (VPC, EC2, S3, IAM) com Terratest + Checkov no CI, 100% LocalStack | Terraform, LocalStack, Terratest (Go), Checkov, GitHub Actions |
+| 🎮 [plantao-noc](https://github.com/luciano-veiga/plantao-noc) | Analista NOC aprende a decidir só no plantão real, sob pressão | Jogo de treino jogável no navegador: o alarme toca, você decide e vê o runbook no final | HTML, CSS, JavaScript, GitHub Pages, Runbooks NOC/ISP |
+
+---
+
+## 📜 Certificações
+
+**AWS**
+
+- [AWS Certified Cloud Practitioner](https://www.credly.com/badges/0e405322-90f5-4801-b4dc-8f801d961ffb/public_url)
+- [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/9777f540-902f-4aaf-97aa-985d760590b5/public_url)
+
+**Google / Coursera**
+
+- [Google IT Support Professional Certificate](https://www.credly.com/badges/5ca2644b-9beb-43b2-b668-0e4488cafbdf/public_url)
+- [Google Data Analytics Professional Certificate](https://www.credly.com/badges/562e3b4b-0d52-49cb-be49-53a18f25c0c5/public_url)
+- [Google Cybersecurity Professional Certificate (v.2)](https://www.credly.com/badges/9a0ea508-c87b-49cc-8876-f906bab91716/public_url)
+- [Google AI Essentials](https://www.credly.com/badges/332bf185-6ce1-441f-be0b-aff044d89520/public_url)
+- [Google Prompting Essentials](https://www.credly.com/badges/9b498d1a-4bfc-4682-9741-e604fe2ee83c/public_url)
+- Cisco Networking Academy — Digital Safety and Security Awareness (dez/2026), Digital Awareness (dez/2026), Cisco Networking Academy Learn-A-Thon 2026 (dez/2026) — badges verificáveis em https://www.credly.com/users/luciano-veiga.0baad1ca/badges/credly
+
+---
+
+
+
+## 📊 Stats
+
+[![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luciano-veiga&theme=github_dark)](https://github.com/luciano-veiga)
+
+[![Streak](./profile/streak.svg)](https://github.com/luciano-veiga)
+
+
+## 🧰 Ferramentas que uso no trabalho e nos labs 
+- **Redes:** MikroTik RouterOS, BGP/OSPF, SNMP, Packet Tracer (labs)
+- **Monitoramento:** Zabbix, Prometheus, Grafana
+- **Cloud/IaC:** AWS, Terraform, LocalStack, Docker, GitHub Actions
+- **Scripts e web dos projetos:** Python, Bash, HTML/CSS/JavaScript
+
+
+
+![Profile Views](https://komarev.com/ghpvc/?username=luciano-veiga&color=0e75b6&style=flat-square)
+
+---
+
+### 🚀 Vamos transformar problemas de infraestrutura em soluções automatizadas
+
+🔧 Explore e faça fork dos projetos · 🌟 deixe uma estrela · 🤝 ou me chama pra construirmos algo juntos.
